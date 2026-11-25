@@ -4,7 +4,7 @@
 
 ---
 
-Cybersecurity Engineering M.Sc. student at Politecnico di Torino, working on Kubernetes security, runtime detection and automated incident response. I handled a pro bono incident response on a compromised WordPress website (investigation, recovery and hardening) and built a Kubernetes lab in which Falco detects attacks on a pod and a Python handler isolates it with Cilium. B.Sc. in Computer Science and Engineering from the University of Bologna, with a thesis on lattice-based post-quantum cryptography.
+I'm a Cybersecurity Engineering M.Sc. student at Politecnico di Torino, working on Kubernetes security, runtime detection and automated incident response. I handled a pro bono incident response on a compromised WordPress website (investigation, recovery and hardening), and I built a Kubernetes lab in which Falco detects attacks on a pod and a Python handler isolates it with Cilium. I hold a B.Sc. in Computer Science and Engineering from the University of Bologna, with a thesis on lattice-based post-quantum cryptography. Next, I'm interested in the security of AI and LLM systems.
 
 ---
 
@@ -33,7 +33,7 @@ Cybersecurity Engineering M.Sc. student at Politecnico di Torino, working on Kub
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
-![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=csharp&logoColor=white)
+![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
@@ -60,7 +60,3 @@ Cybersecurity Engineering M.Sc. student at Politecnico di Torino, working on Kub
     <img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
-
----
-
-Independently exploring security of AI and LLM systems (prompt injection, privacy protection, agentic security).
